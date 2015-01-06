@@ -7,3 +7,5 @@ After the installation of the plugins and loading the project in the workspace y
 * The main class (the GWT EntryPoint) is Accurator.java
 
 * When you open the site in your browser it might ask you to install a Google browser plugin. Install that on.
+
+If you wan't interaction with the Cliopatria backend you need to create a file containing the admin username and password. To do this copy the admin.properties.template to admin.properties in the src folder and add the credentials.
